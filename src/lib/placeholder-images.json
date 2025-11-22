@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "content-1",
+      "description": "An abstract digital artwork with vibrant colors.",
+      "imageUrl": "https://images.unsplash.com/photo-1618331833071-ce81bd50d300?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGFydHxlbnwwfHx8fDE3NjM3NjY4OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract art"
+    },
+    {
+      "id": "content-2",
+      "description": "A serene landscape photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1615134732800-ca7ef7a3388c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXJlbmUlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzYzNzU3MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serene landscape"
+    },
+    {
+      "id": "content-3",
+      "description": "A close-up shot of a vintage camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1595401735913-4ca17c66e755?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aW50YWdlJTIwY2FtZXJhfGVufDB8fHx8MTc2MzgwODgyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage camera"
+    },
+    {
+      "id": "content-4",
+      "description": "A futuristic city skyline at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1512364615838-8088a04a778b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmdXR1cmlzdGljJTIwY2l0eXxlbnwwfHx8fDE3NjM3NzgwOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "membership-pass-1",
+      "description": "Gold membership pass.",
+      "imageUrl": "https://images.unsplash.com/photo-1724226305376-61fb9c1cdc70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb2xkJTIwdGlja2V0fGVufDB8fHx8MTc2MzgwODgyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold ticket"
+    },
+    {
+      "id": "membership-pass-2",
+      "description": "Silver membership pass.",
+      "imageUrl": "https://images.unsplash.com/photo-1626207887298-da2fc1f50e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaWx2ZXIlMjB0aWNrZXR8ZW58MHx8fHwxNzYzODA4ODIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver ticket"
+    },
+    {
+      "id": "membership-pass-3",
+      "description": "Bronze membership pass.",
+      "imageUrl": "https://images.unsplash.com/photo-1761747874830-136049dc2061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxicm9uemUlMjB0aWNrZXR8ZW58MHx8fHwxNzYzODA4ODIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bronze ticket"
+    }
+  ]
 }
